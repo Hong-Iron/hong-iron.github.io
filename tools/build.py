@@ -134,7 +134,8 @@ SITE = "https://smash-univ.app/"
 import sys
 sys.path.insert(0, str(root / "tools"))
 import pages   # 안내 글 페이지(src/pages/*.html → site/*.html)
-urls = [SITE] + pages.build() + [SITE + "privacy.html"] + [s["url"] for s in sorted(schools, key=lambda s: s["code"])]
+# SERVICES/: 서비스 목록 페이지(Hong-Iron/SERVICES 레포)
+urls = [SITE] + pages.build() + [SITE + "privacy.html", SITE + "SERVICES/"] + [s["url"] for s in sorted(schools, key=lambda s: s["code"])]
 assert all(u.startswith(SITE) for u in urls), "schools.json에 smash-univ.app 밖의 주소가 있다"
 body = "".join(f"  <url><loc>{escape(u)}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)
 (root / "site" / "sitemap.xml").write_text(

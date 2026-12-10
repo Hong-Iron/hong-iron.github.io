@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>서비스 — SMASH 대학교를 만든 사람이 만든 것들</title>
+<meta name="description" content="SMASH 대학교를 만든 홍철민(@Hong_Iron_DEV)이 만든 서비스 모음입니다. 종강 파이터, 데굴, 고양이 타이머, 바이블 타임라인 같은 웹 서비스와 Folio, KOTEacher 같은 앱을 모았습니다.">
+<link rel="canonical" href="https://smash-univ.app/SERVICES/">
+<meta property="og:site_name" content="SMASH 대학교">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="SMASH 서비스 모음">
+<meta property="og:description" content="SMASH 대학교를 만든 사람이 만든 것들">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://smash-univ.app/SERVICES/">
+<meta property="og:image" content="https://smash-univ.app/SERVICES/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://smash-univ.app/SERVICES/og.png">
+<link rel="icon" href="icon-32.png" sizes="32x32">
+<link rel="icon" href="icon-512.png" sizes="512x512">
+<link rel="apple-touch-icon" href="icon-180.png">
+<script data-goatcounter="https://sassafras.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+/* SMASH 대학교 허브와 같은 어두운 아케이드 톤. 위 막대 → 제목 → 서비스 카드 격자(학교 목록과 같은 카드) */
+:root {
+  --bg: #0b0d12; --panel: #151922; --panel-hi: #1c2230; --line: #2a3140;
+  --fg: #eef1f6; --muted: #9aa4b2; --hot: #ff6a2b; --gold: #ffd23f;
+  --r: 14px;
+  --font-display: "Bungee", Impact, "Arial Black", sans-serif;
+  --font-ui: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 15px/1.6 var(--font-ui); }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: calc(28px + env(safe-area-inset-top, 0px)) 16px calc(40px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 28px; }
+.topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.games { display: inline-flex; padding: 3px; gap: 2px; background: rgba(21, 25, 34, .82); border: 1px solid var(--line); border-radius: 999px; }
+.games a { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px; color: var(--fg); text-decoration: none; font: 600 14px/1.2 var(--font-ui); white-space: nowrap; }
+.games a:hover { background: var(--panel-hi); }
+.games a[aria-current="page"] { background: var(--gold); color: #1a1405; }
+@media (max-width: 420px) { .games a { padding: 7px 11px; } }
+.maker { margin: 0; color: var(--muted); font-size: 13px; }
+.maker a { text-decoration: none; }
+.maker a:hover { color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
+.hero { display: grid; gap: 10px; padding-top: 8px; }
+.hero h1 { margin: 0; font: 400 clamp(40px, 8vw, 80px)/0.95 var(--font-display); transform: skewX(-8deg); transform-origin: left; color: #fff; -webkit-text-stroke: 2px #2a1206; text-shadow: 0 6px 0 rgba(0, 0, 0, .45), 0 0 40px rgba(255, 110, 40, .45); }
+.hero h1 span { color: var(--gold); }
+.hero p { margin: 0; max-width: 60ch; color: var(--muted); font-size: 16px; }
+.list-head { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14px; }
+.cat { display: grid; gap: 12px; }
+main > .cat + .cat { margin-top: 4px; }
+.list-head .note { flex-basis: 100%; margin-top: -6px; font-size: 13px; }
+.list-head { flex-wrap: wrap; }
+.list-head h2 { margin: 0; color: var(--fg); font: 400 22px/1.2 var(--font-display); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.card { display: grid; grid-template-rows: auto 1fr; overflow: hidden; text-decoration: none; color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); transition: transform .15s, border-color .15s, background .15s; }
+.card:hover { transform: translateY(-3px); border-color: var(--hot); background: var(--panel-hi); }
+.card img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; background: #10141b; border-bottom: 1px solid var(--line); }
+.card img.px { image-rendering: pixelated; }
+.card .body { display: grid; align-content: start; gap: 4px; padding: 14px 16px 16px; min-width: 0; }
+.card .name { font-weight: 700; font-size: 18px; }
+.card .line { color: var(--muted); font-size: 14px; }
+.card .go { margin-top: 8px; justify-self: start; padding: 7px 14px; border-radius: 8px; background: var(--hot); color: #1a0d05; font-weight: 600; font-size: 14px; }
+footer { color: var(--muted); font-size: 13px; text-align: center; }
+footer a { color: var(--fg); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="topbar">
+    <nav class="games" aria-label="SMASH"><a href="https://smash-univ.app/">SMASH 대학교</a><a href="https://company.smash-univ.app/">SMASH 회사</a><a href="https://smash-univ.app/SERVICES/" aria-current="page">서비스</a></nav>
+    <p class="maker">만든 사람 <a href="https://x.com/Hong_Iron_DEV" target="_blank" rel="noopener">@Hong_Iron_DEV</a> · <a href="https://smash-univ.app/Hongs_Blog/" target="_blank" rel="noopener">블로그 ↗</a> · <a href="https://kmong.com/@HongIron" target="_blank" rel="noopener">크몽 ↗</a> · <a href="https://www.wishket.com/partners/p/cjfals/" target="_blank" rel="noopener">위시켓 ↗</a></p>
+  </div>
+
+  <header class="hero">
+    <h1>SMASH <span>서비스</span></h1>
+    <p>SMASH 대학교를 만든 사람이 만든 것들이에요. 웹 서비스는 설치 없이 휴대폰과 PC에서 바로 쓸 수 있어요.</p>
+  </header>
+
+  <!-- 카테고리마다 section 하나. 서비스를 더할 때는 맞는 카테고리에 카드(<a class="card">…</a>) 하나를 복사해 고친다. data-id는 방문 통계 이름(services-<id>)이 된다 -->
+  <section class="cat" aria-labelledby="cat-games">
+    <div class="list-head"><h2 id="cat-games">게임</h2><span class="count"></span></div>
+    <div class="grid">
+      <a class="card" href="https://smash-univ.app/JONGGANG-FIGHTER/" data-id="jonggang">
+        <img src="https://smash-univ.app/JONGGANG-FIGHTER/og.png" alt="종강 파이터 게임 화면" width="1200" height="630" loading="lazy" decoding="async" class="px">
+        <div class="body"><span class="name">종강 파이터</span><span class="line">연타로 과제를 내고 교수님 말풍선을 받아치는 도트 격투 게임</span><span class="go">한 판 하러 가기 →</span></div>
+      </a>
+      <a class="card" href="https://smash-univ.app/daegul/" data-id="daegul">
+        <img src="img/daegul.jpg" alt="데굴 게임 화면" width="1200" height="630" loading="lazy" decoding="async">
+        <div class="body"><span class="name">데굴</span><span class="line">전국 대학 캠퍼스를 이어 붙인 내리막을 공으로 굴러 내려가며 건물을 붙이는 게임</span><span class="go">굴러 가기 →</span></div>
+      </a>
+    </div>
+  </section>
+  <section class="cat" aria-labelledby="cat-study">
+    <div class="list-head"><h2 id="cat-study">공부 도구</h2><span class="count"></span></div>
+    <div class="grid">
+      <a class="card" href="https://smash-univ.app/CAT-TIMER/" data-id="cat-timer">
+        <img src="https://smash-univ.app/CAT-TIMER/og.png" alt="고양이 타이머 화면" width="1200" height="630" loading="lazy" decoding="async">
+        <div class="body"><span class="name">고양이 타이머</span><span class="line">집중을 마칠 때마다 고양이가 한 마리씩 놀러 오는 3D 뽀모도로 타이머</span><span class="go">쓰러 가기 →</span></div>
+      </a>
+      <a class="card" href="https://smash-univ.app/VISUAL-TIMER/" data-id="visual-timer">
+        <img src="https://smash-univ.app/VISUAL-TIMER/og.png" alt="Visual Timer 화면" width="1200" height="630" loading="lazy" decoding="async">
+        <div class="body"><span class="name">Visual Timer</span><span class="line">다이얼을 돌려 쓰는 3D 디스크 타이머. 집중을 마치면 토마토가 쌓여요 (영어)</span><span class="go">쓰러 가기 →</span></div>
+      </a>
+    </div>
+  </section>
+  <section class="cat" aria-labelledby="cat-academic">
+    <div class="list-head"><h2 id="cat-academic">학문</h2><span class="count"></span></div>
+    <div class="grid">
+      <a class="card" href="https://smash-univ.app/BIBLE-TIMELINE/" data-id="bible-timeline">
+        <img src="https://smash-univ.app/BIBLE-TIMELINE/og.jpg" alt="바이블 타임라인 화면" width="1200" height="630" loading="lazy" decoding="async">
+        <div class="body"><span class="name">바이블 타임라인</span><span class="line">성경 속 사건을 옆으로 넘기며 구절과 지도, 실제 유물 사진을 함께 보는 연표</span><span class="go">보러 가기 →</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="cat" aria-labelledby="cat-projects">
+    <div class="list-head"><h2 id="cat-projects">프로젝트</h2><span class="count"></span><span class="note">웹에서 바로 쓰는 서비스는 아니지만 직접 만든 앱과 도구예요</span></div>
+    <div class="grid">
+      <a class="card" href="https://g2b-masters.electerior.co.kr/" data-id="g2b" target="_blank" rel="noopener">
+        <img src="img/g2b.jpg" alt="G2BMaster 화면" width="1200" height="630" loading="lazy" decoding="async">
+        <div class="body"><span class="name">G2BMaster</span><span class="line">나라장터·국방전자조달 입찰공고를 한곳에 모아 AI로 요약하는 공공조달 플랫폼. 일렉테리어에서 백엔드·데이터·AI 기능을 맡았어요</span><span class="go">사이트 보기 ↗</span></div>
+      </a>
+      <a class="card" href="https://github.com/Hong-Iron/folio" data-id="folio" target="_blank" rel="noopener">
+        <img src="img/folio.jpg" alt="Folio 화면" width="1200" height="630" loading="lazy" decoding="async">
+        <div class="body"><span class="name">Folio</span><span class="line">실제로 공부한 시간만 세는 macOS 메뉴 막대 앱. 계정도 네트워크도 없이 내 Mac 안에서만 돌아요</span><span class="go">GitHub에서 보기 ↗</span></div>
+      </a>
+      <a class="card" href="https://github.com/Hong-Iron/KOTEacher" data-id="koteacher" target="_blank" rel="noopener">
+        <img src="img/koteacher.jpg" alt="KOTEacher 화면" width="1200" height="630" loading="lazy" decoding="async">
+        <div class="body"><span class="name">KOTEacher</span><span class="line">정답 대신 질문으로 이끄는 로컬 AI 코치가 들어간 코딩테스트 연습 앱</span><span class="go">GitHub에서 보기 ↗</span></div>
+      </a>
+      <a class="card" href="https://github.com/Hong-Iron/DocSim" data-id="docsim" target="_blank" rel="noopener">
+        <img src="img/docsim.jpg" alt="DocSim 소개 그림" width="1200" height="630" loading="lazy" decoding="async">
+        <div class="body"><span class="name">DocSim</span><span class="line">문서를 밖으로 보내지 않고 내 컴퓨터에서 의미별로 묶고 관계를 보여 주는 데스크톱 앱</span><span class="go">GitHub에서 보기 ↗</span></div>
+      </a>
+      <a class="card" href="https://github.com/Hong-Iron/NL-Miner" data-id="nl-miner" target="_blank" rel="noopener">
+        <img src="img/nl-miner.jpg" alt="NL-MINER 소개 그림" width="1200" height="630" loading="lazy" decoding="async">
+        <div class="body"><span class="name">NL-MINER</span><span class="line">노트를 블록과 개념으로 쪼개 서로 이어져야 할 노트를 찾아 주는 Obsidian 플러그인·Claude Code 스킬</span><span class="go">GitHub에서 보기 ↗</span></div>
+      </a>
+    </div>
+  </section>
+
+  <footer>SMASH 대학교 · <a href="https://smash-univ.app/">허브로 돌아가기</a></footer>
+</main>
+<script>
+  (function () {
+    var cards = document.querySelectorAll('.card');
+    document.querySelectorAll('.cat').forEach(function (c) { c.querySelector('.count').textContent = c.querySelectorAll('.card').length + '개'; });
+    // 누르면 방문 통계에 services-<id>로 센다
+    cards.forEach(function (a) {
+      a.addEventListener('click', function () { try { var g = window.goatcounter; if (g && g.count) g.count({ path: 'services-' + a.dataset.id, title: 'SMASH services', event: true }); } catch (e) {} });
+    });
+  })();
+</script>
+</body>
+</html>
