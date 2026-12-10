@@ -49,7 +49,12 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 .maker { margin: 0; color: var(--muted); font-size: 13px; }
 .maker a { text-decoration: none; }
 .maker a:hover { color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
-.hero { display: grid; gap: 10px; padding-top: 8px; }
+/* 위쪽 배경: 서비스 화면들을 기울여 모은 그림(hero.webp)을 어둡게 깔고 아래로 갈수록 바탕색에 묻힌다 (허브의 .scene과 같은 방식) */
+.scene { position: absolute; inset: 0 0 auto 0; height: min(560px, 72vh); z-index: -1; overflow: hidden; pointer-events: none; }
+.scene img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; filter: blur(2px); transform: scale(1.03); }
+.scene::after { content: ""; position: absolute; inset: 0; background: rgba(11, 13, 18, .8); box-shadow: inset 0 -160px 120px -40px var(--bg); }
+@media (max-width: 640px) { .scene { height: 380px; } }
+.hero { display: grid; gap: 10px; padding: 48px 0 40px; }
 .hero h1 { margin: 0; font: 400 clamp(40px, 8vw, 80px)/0.95 var(--font-display); transform: skewX(-8deg); transform-origin: left; color: #fff; -webkit-text-stroke: 2px #2a1206; text-shadow: 0 6px 0 rgba(0, 0, 0, .45), 0 0 40px rgba(255, 110, 40, .45); }
 .hero h1 span { color: var(--gold); }
 .hero p { margin: 0; max-width: 60ch; color: var(--muted); font-size: 16px; }
@@ -73,6 +78,7 @@ footer a { color: var(--fg); }
 </style>
 </head>
 <body>
+<div class="scene" aria-hidden="true"><img src="hero.webp" alt="" width="1600" height="640" fetchpriority="high"></div>
 <main class="wrap">
   <div class="topbar">
     <nav class="games" aria-label="SMASH"><a href="https://smash-univ.app/">SMASH 대학교</a><a href="https://company.smash-univ.app/">SMASH 회사</a><a href="https://smash-univ.app/SERVICES/" aria-current="page">서비스</a></nav>
@@ -81,7 +87,6 @@ footer a { color: var(--fg); }
 
   <header class="hero">
     <h1>SMASH <span>서비스</span></h1>
-    <p>SMASH 대학교를 만든 사람이 만든 것들이에요. 웹 서비스는 설치 없이 휴대폰과 PC에서 바로 쓸 수 있어요.</p>
   </header>
 
   <!-- 카테고리마다 section 하나. 서비스를 더할 때는 맞는 카테고리에 카드(<a class="card">…</a>) 하나를 복사해 고친다. data-id는 방문 통계 이름(services-<id>)이 된다 -->
@@ -124,7 +129,7 @@ footer a { color: var(--fg); }
   <section class="cat" aria-labelledby="cat-projects">
     <div class="list-head"><h2 id="cat-projects">프로젝트</h2><span class="count"></span><span class="note">웹에서 바로 쓰는 서비스는 아니지만 직접 만든 앱과 도구예요</span></div>
     <div class="grid">
-      <a class="card" href="https://g2b-masters.electerior.co.kr/" data-id="g2b" target="_blank" rel="noopener">
+      <a class="card" href="https://electerior.co.kr/" data-id="g2b" target="_blank" rel="noopener">
         <img src="img/g2b.jpg" alt="G2BMaster 화면" width="1200" height="630" loading="lazy" decoding="async">
         <div class="body"><span class="name">G2BMaster</span><span class="line">나라장터·국방전자조달 입찰공고를 한곳에 모아 AI로 요약하는 공공조달 플랫폼. 일렉테리어에서 백엔드·데이터·AI 기능을 맡았어요</span><span class="go">사이트 보기 ↗</span></div>
       </a>
