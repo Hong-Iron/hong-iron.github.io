@@ -16,6 +16,7 @@
 | 가천대학교 글로벌캠퍼스 | https://smash-univ.app/SMASH-GACHON/ | [SMASH-GACHON](https://github.com/Hong-Iron/SMASH-GACHON) |
 | 가천대학교 메디컬캠퍼스 | https://smash-univ.app/SMASH-GACHON-MEDICAL/ | [SMASH-GACHON-MEDICAL](https://github.com/Hong-Iron/SMASH-GACHON-MEDICAL) |
 | 가톨릭관동대학교 | https://smash-univ.app/SMASH-CKU/ | [SMASH-CKU](https://github.com/Hong-Iron/SMASH-CKU) |
+| 가톨릭꽃동네대학교 | https://smash-univ.app/SMASH-KKOTTONGNAE/ | [SMASH-KKOTTONGNAE](https://github.com/Hong-Iron/SMASH-KKOTTONGNAE) |
 | 가톨릭대학교 성심교정 | https://smash-univ.app/SMASH-CUK/ | [SMASH-CUK](https://github.com/Hong-Iron/SMASH-CUK) |
 | 가톨릭대학교 성의교정 | https://smash-univ.app/SMASH-CUK-SONGEUI/ | [SMASH-CUK-SONGEUI](https://github.com/Hong-Iron/SMASH-CUK-SONGEUI) |
 | 가톨릭상지대학교 | https://smash-univ.app/SMASH-CSJ/ | [SMASH-CSJ](https://github.com/Hong-Iron/SMASH-CSJ) |
@@ -27,11 +28,13 @@
 | 강원대학교 삼척캠퍼스 | https://smash-univ.app/SMASH-KANGWON-SAMCHEOK/ | [SMASH-KANGWON-SAMCHEOK](https://github.com/Hong-Iron/SMASH-KANGWON-SAMCHEOK) |
 | 강원대학교 원주캠퍼스 | https://smash-univ.app/SMASH-KANGWON-WONJU/ | [SMASH-KANGWON-WONJU](https://github.com/Hong-Iron/SMASH-KANGWON-WONJU) |
 | 강원대학교 춘천캠퍼스 | https://smash-univ.app/SMASH-KANGWON/ | [SMASH-KANGWON](https://github.com/Hong-Iron/SMASH-KANGWON) |
+| 강원도립대학교 | https://smash-univ.app/SMASH-GWSU/ | [SMASH-GWSU](https://github.com/Hong-Iron/SMASH-GWSU) |
 | 거제대학교 | https://smash-univ.app/SMASH-GEOJE/ | [SMASH-GEOJE](https://github.com/Hong-Iron/SMASH-GEOJE) |
 | 건국대학교 글로컬캠퍼스 | https://smash-univ.app/SMASH-KONKUK-GLOCAL/ | [SMASH-KONKUK-GLOCAL](https://github.com/Hong-Iron/SMASH-KONKUK-GLOCAL) |
 | 건국대학교 서울캠퍼스 | https://smash-univ.app/SMASH-KONKUK/ | [SMASH-KONKUK](https://github.com/Hong-Iron/SMASH-KONKUK) |
 | 건양대학교 논산캠퍼스 | https://smash-univ.app/SMASH-KONYANG/ | [SMASH-KONYANG](https://github.com/Hong-Iron/SMASH-KONYANG) |
 | 건양대학교 대전메디컬캠퍼스 | https://smash-univ.app/SMASH-KONYANG-DAEJEON/ | [SMASH-KONYANG-DAEJEON](https://github.com/Hong-Iron/SMASH-KONYANG-DAEJEON) |
+| 경기과학기술대학교 | https://smash-univ.app/SMASH-GTEC/ | [SMASH-GTEC](https://github.com/Hong-Iron/SMASH-GTEC) |
 | 경기대학교 서울캠퍼스 | https://smash-univ.app/SMASH-KYONGGI-SEOUL/ | [SMASH-KYONGGI-SEOUL](https://github.com/Hong-Iron/SMASH-KYONGGI-SEOUL) |
 | 경기대학교 수원캠퍼스 | https://smash-univ.app/SMASH-KYONGGI/ | [SMASH-KYONGGI](https://github.com/Hong-Iron/SMASH-KYONGGI) |
 | 경남대학교 | https://smash-univ.app/SMASH-KYUNGNAM/ | [SMASH-KYUNGNAM](https://github.com/Hong-Iron/SMASH-KYUNGNAM) |
@@ -120,6 +123,7 @@
 | 대구예술대학교 | https://smash-univ.app/SMASH-DAEGU-ARTS/ | [SMASH-DAEGU-ARTS](https://github.com/Hong-Iron/SMASH-DAEGU-ARTS) |
 | 대구한의대학교 삼성캠퍼스 | https://smash-univ.app/SMASH-DHU/ | [SMASH-DHU](https://github.com/Hong-Iron/SMASH-DHU) |
 | 대덕대학교 | https://smash-univ.app/SMASH-DDU/ | [SMASH-DDU](https://github.com/Hong-Iron/SMASH-DDU) |
+| 대동대학교 | https://smash-univ.app/SMASH-DAEDONG/ | [SMASH-DAEDONG](https://github.com/Hong-Iron/SMASH-DAEDONG) |
 | 대림대학교 | https://smash-univ.app/SMASH-DAELIM/ | [SMASH-DAELIM](https://github.com/Hong-Iron/SMASH-DAELIM) |
 | 대전과학기술대학교 | https://smash-univ.app/SMASH-DST/ | [SMASH-DST](https://github.com/Hong-Iron/SMASH-DST) |
 | 대전대학교 | https://smash-univ.app/SMASH-DJU/ | [SMASH-DJU](https://github.com/Hong-Iron/SMASH-DJU) |
@@ -205,6 +209,7 @@
 | 성균관대학교 자연과학캠퍼스 | https://smash-univ.app/SMASH-SKKU-SUWON/ | [SMASH-SKKU-SUWON](https://github.com/Hong-Iron/SMASH-SKKU-SUWON) |
 | 성신여자대학교 돈암수정캠퍼스 | https://smash-univ.app/SMASH-SUNGSHIN/ | [SMASH-SUNGSHIN](https://github.com/Hong-Iron/SMASH-SUNGSHIN) |
 | 성신여자대학교 미아운정그린캠퍼스 | https://smash-univ.app/SMASH-SUNGSHIN-UNJEONG/ | [SMASH-SUNGSHIN-UNJEONG](https://github.com/Hong-Iron/SMASH-SUNGSHIN-UNJEONG) |
+| 세경대학교 | https://smash-univ.app/SMASH-SEKYUNG/ | [SMASH-SEKYUNG](https://github.com/Hong-Iron/SMASH-SEKYUNG) |
 | 세명대학교 | https://smash-univ.app/SMASH-SEMYUNG/ | [SMASH-SEMYUNG](https://github.com/Hong-Iron/SMASH-SEMYUNG) |
 | 세종대학교 | https://smash-univ.app/SMASH-SEJONG/ | [SMASH-SEJONG](https://github.com/Hong-Iron/SMASH-SEJONG) |
 | 세한대학교 당진캠퍼스 | https://smash-univ.app/SMASH-SEHAN-DANGJIN/ | [SMASH-SEHAN-DANGJIN](https://github.com/Hong-Iron/SMASH-SEHAN-DANGJIN) |
@@ -226,6 +231,7 @@
 | 신성대학교 | https://smash-univ.app/SMASH-SHINSUNG/ | [SMASH-SHINSUNG](https://github.com/Hong-Iron/SMASH-SHINSUNG) |
 | 신안산대학교 | https://smash-univ.app/SMASH-SAU/ | [SMASH-SAU](https://github.com/Hong-Iron/SMASH-SAU) |
 | 신한대학교 의정부캠퍼스 | https://smash-univ.app/SMASH-SHINHAN/ | [SMASH-SHINHAN](https://github.com/Hong-Iron/SMASH-SHINHAN) |
+| 아신대학교 | https://smash-univ.app/SMASH-ACTS/ | [SMASH-ACTS](https://github.com/Hong-Iron/SMASH-ACTS) |
 | 아주대학교 | https://smash-univ.app/SMASH-AJOU/ | [SMASH-AJOU](https://github.com/Hong-Iron/SMASH-AJOU) |
 | 아주자동차대학교 | https://smash-univ.app/SMASH-AJU-MOTOR/ | [SMASH-AJU-MOTOR](https://github.com/Hong-Iron/SMASH-AJU-MOTOR) |
 | 안동과학대학교 | https://smash-univ.app/SMASH-ASC/ | [SMASH-ASC](https://github.com/Hong-Iron/SMASH-ASC) |
@@ -247,6 +253,7 @@
 | 예원예술대학교 | https://smash-univ.app/SMASH-YEWON/ | [SMASH-YEWON](https://github.com/Hong-Iron/SMASH-YEWON) |
 | 오산대학교 | https://smash-univ.app/SMASH-OSAN/ | [SMASH-OSAN](https://github.com/Hong-Iron/SMASH-OSAN) |
 | 용인대학교 | https://smash-univ.app/SMASH-YONGIN/ | [SMASH-YONGIN](https://github.com/Hong-Iron/SMASH-YONGIN) |
+| 용인송담대학교 | https://smash-univ.app/SMASH-SONGDAM/ | [SMASH-SONGDAM](https://github.com/Hong-Iron/SMASH-SONGDAM) |
 | 용인예술과학대학교 | https://smash-univ.app/SMASH-YSC/ | [SMASH-YSC](https://github.com/Hong-Iron/SMASH-YSC) |
 | 우석대학교 전주캠퍼스 | https://smash-univ.app/SMASH-WOOSUK/ | [SMASH-WOOSUK](https://github.com/Hong-Iron/SMASH-WOOSUK) |
 | 우송대학교 동캠퍼스 | https://smash-univ.app/SMASH-WSU-EAST/ | [SMASH-WSU-EAST](https://github.com/Hong-Iron/SMASH-WSU-EAST) |
@@ -280,8 +287,12 @@
 | 전북대학교 전주캠퍼스 | https://smash-univ.app/SMASH-JBNU/ | [SMASH-JBNU](https://github.com/Hong-Iron/SMASH-JBNU) |
 | 전주교육대학교 | https://smash-univ.app/SMASH-JNUE/ | [SMASH-JNUE](https://github.com/Hong-Iron/SMASH-JNUE) |
 | 전주대학교 | https://smash-univ.app/SMASH-JJU/ | [SMASH-JJU](https://github.com/Hong-Iron/SMASH-JJU) |
+| 전주비전대학교 | https://smash-univ.app/SMASH-JEONJU-VISION/ | [SMASH-JEONJU-VISION](https://github.com/Hong-Iron/SMASH-JEONJU-VISION) |
+| 정화예술대학교 | https://smash-univ.app/SMASH-JUNGHWA/ | [SMASH-JUNGHWA](https://github.com/Hong-Iron/SMASH-JUNGHWA) |
+| 제주관광대학교 | https://smash-univ.app/SMASH-JEJU-TOURISM/ | [SMASH-JEJU-TOURISM](https://github.com/Hong-Iron/SMASH-JEJU-TOURISM) |
 | 제주대학교 사라캠퍼스 | https://smash-univ.app/SMASH-JEJU-SARA/ | [SMASH-JEJU-SARA](https://github.com/Hong-Iron/SMASH-JEJU-SARA) |
 | 제주대학교 아라캠퍼스 | https://smash-univ.app/SMASH-JEJU/ | [SMASH-JEJU](https://github.com/Hong-Iron/SMASH-JEJU) |
+| 제주한라대학교 | https://smash-univ.app/SMASH-JEJU-HALLA/ | [SMASH-JEJU-HALLA](https://github.com/Hong-Iron/SMASH-JEJU-HALLA) |
 | 조선대학교 | https://smash-univ.app/SMASH-CHOSUN/ | [SMASH-CHOSUN](https://github.com/Hong-Iron/SMASH-CHOSUN) |
 | 조선이공대학교 | https://smash-univ.app/SMASH-CST/ | [SMASH-CST](https://github.com/Hong-Iron/SMASH-CST) |
 | 중부대학교 고양캠퍼스 | https://smash-univ.app/SMASH-JOONGBU-GOYANG/ | [SMASH-JOONGBU-GOYANG](https://github.com/Hong-Iron/SMASH-JOONGBU-GOYANG) |
@@ -293,6 +304,7 @@
 | 진주보건대학교 | https://smash-univ.app/SMASH-JHC/ | [SMASH-JHC](https://github.com/Hong-Iron/SMASH-JHC) |
 | 차의과학대학교 포천캠퍼스 | https://smash-univ.app/SMASH-CHA/ | [SMASH-CHA](https://github.com/Hong-Iron/SMASH-CHA) |
 | 창신대학교 | https://smash-univ.app/SMASH-CHANGSHIN/ | [SMASH-CHANGSHIN](https://github.com/Hong-Iron/SMASH-CHANGSHIN) |
+| 창원문성대학교 | https://smash-univ.app/SMASH-MUNSUNG/ | [SMASH-MUNSUNG](https://github.com/Hong-Iron/SMASH-MUNSUNG) |
 | 청강문화산업대학교 | https://smash-univ.app/SMASH-CHUNGKANG/ | [SMASH-CHUNGKANG](https://github.com/Hong-Iron/SMASH-CHUNGKANG) |
 | 청암대학교 | https://smash-univ.app/SMASH-CHEONGAM/ | [SMASH-CHEONGAM](https://github.com/Hong-Iron/SMASH-CHEONGAM) |
 | 청운대학교 인천캠퍼스 | https://smash-univ.app/SMASH-CHUNGWOON-INCHEON/ | [SMASH-CHUNGWOON-INCHEON](https://github.com/Hong-Iron/SMASH-CHUNGWOON-INCHEON) |
@@ -305,6 +317,7 @@
 | 춘해보건대학교 | https://smash-univ.app/SMASH-CHOONHAE/ | [SMASH-CHOONHAE](https://github.com/Hong-Iron/SMASH-CHOONHAE) |
 | 충남대학교 대덕캠퍼스 | https://smash-univ.app/SMASH-CNU/ | [SMASH-CNU](https://github.com/Hong-Iron/SMASH-CNU) |
 | 충남대학교 보운캠퍼스 | https://smash-univ.app/SMASH-CNU-BOWOON/ | [SMASH-CNU-BOWOON](https://github.com/Hong-Iron/SMASH-CNU-BOWOON) |
+| 충남도립대학교 | https://smash-univ.app/SMASH-CNSU/ | [SMASH-CNSU](https://github.com/Hong-Iron/SMASH-CNSU) |
 | 충북대학교 개신캠퍼스 | https://smash-univ.app/SMASH-CBNU/ | [SMASH-CBNU](https://github.com/Hong-Iron/SMASH-CBNU) |
 | 충북보건과학대학교 | https://smash-univ.app/SMASH-CHSU/ | [SMASH-CHSU](https://github.com/Hong-Iron/SMASH-CHSU) |
 | 충청대학교 | https://smash-univ.app/SMASH-CHUNGCHEONG/ | [SMASH-CHUNGCHEONG](https://github.com/Hong-Iron/SMASH-CHUNGCHEONG) |
@@ -316,6 +329,7 @@
 | 한국관광대학교 | https://smash-univ.app/SMASH-KTC/ | [SMASH-KTC](https://github.com/Hong-Iron/SMASH-KTC) |
 | 한국교원대학교 | https://smash-univ.app/SMASH-KNUE/ | [SMASH-KNUE](https://github.com/Hong-Iron/SMASH-KNUE) |
 | 한국기술교육대학교 | https://smash-univ.app/SMASH-KOREATECH/ | [SMASH-KOREATECH](https://github.com/Hong-Iron/SMASH-KOREATECH) |
+| 한국뉴욕주립대학교 | https://smash-univ.app/SMASH-SUNYK/ | [SMASH-SUNYK](https://github.com/Hong-Iron/SMASH-SUNYK) |
 | 한국성서대학교 | https://smash-univ.app/SMASH-KBU/ | [SMASH-KBU](https://github.com/Hong-Iron/SMASH-KBU) |
 | 한국에너지공과대학교 | https://smash-univ.app/SMASH-KENTECH/ | [SMASH-KENTECH](https://github.com/Hong-Iron/SMASH-KENTECH) |
 | 한국영상대학교 | https://smash-univ.app/SMASH-KUMA/ | [SMASH-KUMA](https://github.com/Hong-Iron/SMASH-KUMA) |
@@ -325,6 +339,7 @@
 | 한국전통문화대학교 | https://smash-univ.app/SMASH-KNUH/ | [SMASH-KNUH](https://github.com/Hong-Iron/SMASH-KNUH) |
 | 한국체육대학교 | https://smash-univ.app/SMASH-KNSU/ | [SMASH-KNSU](https://github.com/Hong-Iron/SMASH-KNSU) |
 | 한국침례신학대학교 | https://smash-univ.app/SMASH-KBTUS/ | [SMASH-KBTUS](https://github.com/Hong-Iron/SMASH-KBTUS) |
+| 한국학중앙연구원 한국학대학원 | https://smash-univ.app/SMASH-AKS/ | [SMASH-AKS](https://github.com/Hong-Iron/SMASH-AKS) |
 | 한국항공대학교 | https://smash-univ.app/SMASH-KAU/ | [SMASH-KAU](https://github.com/Hong-Iron/SMASH-KAU) |
 | 한남대학교 | https://smash-univ.app/SMASH-HNU/ | [SMASH-HNU](https://github.com/Hong-Iron/SMASH-HNU) |
 | 한동대학교 | https://smash-univ.app/SMASH-HANDONG/ | [SMASH-HANDONG](https://github.com/Hong-Iron/SMASH-HANDONG) |
@@ -342,11 +357,13 @@
 | 협성대학교 | https://smash-univ.app/SMASH-UHS/ | [SMASH-UHS](https://github.com/Hong-Iron/SMASH-UHS) |
 | 혜전대학교 | https://smash-univ.app/SMASH-HYEJEON/ | [SMASH-HYEJEON](https://github.com/Hong-Iron/SMASH-HYEJEON) |
 | 호남대학교 | https://smash-univ.app/SMASH-HONAM/ | [SMASH-HONAM](https://github.com/Hong-Iron/SMASH-HONAM) |
+| 호산대학교 | https://smash-univ.app/SMASH-HOSAN/ | [SMASH-HOSAN](https://github.com/Hong-Iron/SMASH-HOSAN) |
 | 호서대학교 아산캠퍼스 | https://smash-univ.app/SMASH-HOSEO/ | [SMASH-HOSEO](https://github.com/Hong-Iron/SMASH-HOSEO) |
 | 호서대학교 천안캠퍼스 | https://smash-univ.app/SMASH-HOSEO-CHEONAN/ | [SMASH-HOSEO-CHEONAN](https://github.com/Hong-Iron/SMASH-HOSEO-CHEONAN) |
 | 호원대학교 | https://smash-univ.app/SMASH-HOWON/ | [SMASH-HOWON](https://github.com/Hong-Iron/SMASH-HOWON) |
 | 홍익대학교 서울캠퍼스 | https://smash-univ.app/SMASH-HONGIK/ | [SMASH-HONGIK](https://github.com/Hong-Iron/SMASH-HONGIK) |
 | 홍익대학교 세종캠퍼스 | https://smash-univ.app/SMASH-HONGIK-SEJONG/ | [SMASH-HONGIK-SEJONG](https://github.com/Hong-Iron/SMASH-HONGIK-SEJONG) |
+| 화성의과학대학교 | https://smash-univ.app/SMASH-HWASEONG-MED/ | [SMASH-HWASEONG-MED](https://github.com/Hong-Iron/SMASH-HWASEONG-MED) |
 
 ## 학교 대항 랭킹
 

@@ -336,5 +336,22 @@ insert into public.smash_school (code, name, buildings) values
   ('BUCHEON-SOSA', '부천대학교 소사캠퍼스', 2),
   ('KNU-DONGIN', '경북대학교 동인캠퍼스', 5),
   ('WSU-EAST', '우송대학교 동캠퍼스', 10),
-  ('GNU-TONGYEONG', '경상국립대학교 통영캠퍼스', 16)
+  ('GNU-TONGYEONG', '경상국립대학교 통영캠퍼스', 16),
+  ('JEONJU-VISION', '전주비전대학교', 21),
+  ('GTEC', '경기과학기술대학교', 16),
+  ('JUNGHWA', '정화예술대학교', 3),
+  ('HWASEONG-MED', '화성의과학대학교', 4),
+  ('HOSAN', '호산대학교', 14),
+  ('DAEDONG', '대동대학교', 1),
+  ('SUNYK', '한국뉴욕주립대학교', 3),
+  ('JEJU-TOURISM', '제주관광대학교', 8),
+  ('MUNSUNG', '창원문성대학교', 24),
+  ('ACTS', '아신대학교', 10),
+  ('SONGDAM', '용인송담대학교', 15),
+  ('JEJU-HALLA', '제주한라대학교', 16),
+  ('CNSU', '충남도립대학교', 10),
+  ('GWSU', '강원도립대학교', 25),
+  ('KKOTTONGNAE', '가톨릭꽃동네대학교', 8),
+  ('SEKYUNG', '세경대학교', 18),
+  ('AKS', '한국학중앙연구원 한국학대학원', 18)
 on conflict (code) do update set name = excluded.name, buildings = excluded.buildings;
